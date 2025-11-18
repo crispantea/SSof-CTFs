@@ -58,4 +58,4 @@ No rate-limit or protection exists.
 9. Continue until the guessed value matches the server’s secret number.
    At that moment, the server responds confirming the correct value.
 
-[POC](https://gitlab.rnl.tecnico.ulisboa.pt/ssof2526/writeups/ist1106324/-/blob/main/code/lab2/Guess_a_BIG_Number.py)
+[POC](https://gitlab.rnl.tecnico.ulisboa.pt/ssof2526/writeups/ist1106324/-/blob/master/code/lab2/Guess_a_BIG_Number.py)
