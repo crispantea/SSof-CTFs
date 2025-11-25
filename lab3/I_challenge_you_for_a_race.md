@@ -53,5 +53,7 @@ The concurrency vulnerability is a classic TOCTOU race condition where:
    - The flag content is displayed in the output
 
 [runner.sh](https://gitlab.rnl.tecnico.ulisboa.pt/ssof2526/writeups/ist1106324/-/blob/master/code/lab3/runner.sh)
+
 [flip.sh](https://gitlab.rnl.tecnico.ulisboa.pt/ssof2526/writeups/ist1106324/-/blob/master/code/lab3/flip.sh)
+
 [exploitation_commands.md](https://gitlab.rnl.tecnico.ulisboa.pt/ssof2526/writeups/ist1106324/-/blob/master/code/lab3/exploitation_commands.md)
