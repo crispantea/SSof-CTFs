@@ -1,4 +1,4 @@
-# CTF Challenge Writeup: Race Condition in File Access Check
+# Challenge I challenge you for a race writeup
 
 ## Vulnerability
 Time-of-Check to Time-of-Use (TOCTOU) Race Condition in File Permission Verification
